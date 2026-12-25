@@ -26,6 +26,12 @@ To see what the LLM-Aided OCR Project can do, check out these example outputs:
 - Detailed logging for process tracking and debugging
 - GPU acceleration for local LLM inference
 
+### Related skill
+
+The [bulk PDF skill](https://jeffreys-skills.md/skills/bulk-convert-huge-folder-of-pdfs-into-markdown?utm_source=github&utm_campaign=llm_aided_ocr) on Jeffrey's Skills.md teaches Claude Code, Codex and other
+coding agents to turn a whole folder of PDFs into clean Markdown: extracting the text, running OCR and fixing its errors.
+It needs a paid subscription; this project works without it.
+
 ## Detailed Technical Overview
 
 ### PDF Processing and OCR
